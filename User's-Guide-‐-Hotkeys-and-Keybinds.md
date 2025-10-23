@@ -1,4 +1,4 @@
-<H2>Source Level Editor 2.104 Hotkeys and Keybinds</H2>
+`Source Level Editor 2.104`
 <H4>Overview</H4>
 Source Level Editor (SLE) adds numerous new hotkeys and keybinds while also reassigning and removing some from Hammer 4.1.<br>On top of that, <u>nearly all hotkeys and keybinds can now be edited by the user instead of being hard-coded</u>.<br>Below are all hotkeys used by default in SLE. The table does not include removed hotkeys from Hammer 4.1.
 <br>
