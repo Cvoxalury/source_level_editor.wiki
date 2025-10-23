@@ -4,7 +4,7 @@ To view the User's Guide, use the sidebar on the right, or click below to go to:
 <br>
 <ul>
 <li><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Hotkeys-and-Keybinds">Hotkeys and Keybinds guide</a>;</li>
-<li><a href="User's Guide - Options Overview - Game Configs.htm">Options overview</a>;</li>
+<li><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options-%E2%80%90-Game-Configs">Options overview</a>;</li>
 <li><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Toolbars-Overview">Toolbars overview</a>;</li>
 </ul>
 Get familiar with using:
