@@ -1,6 +1,6 @@
 `Source Level Editor 2.104`
 <H4>Overview</H4>
-<br>Source Level Editor (SLE) generally follows the same setup process as Hammer 4.1, with notable differences being the Game Config setup, and storing its settings in a separate registry folder; as such, it does not import/inherit program settings from the existing Hammer installation.
+Source Level Editor (SLE) generally follows the same setup process as Hammer 4.1, with notable differences being the Game Config setup, and storing its settings in a separate registry folder; as such, it does not import/inherit program settings from the existing Hammer installation.
 <br>
 SLE also does not overwrite any existing files for either Hammer or any alternative forks. It is self-contained.
 <H4>I. Setting up SLE from scratch</H4>
