@@ -2,10 +2,8 @@
 <br>Source Level Editor (SLE) generally follows the same setup process as Hammer 4.1, with notable differences being the Game Config setup, and storing its settings in a separate registry folder; as such, it does not import/inherit program settings from the existing Hammer installation.
 <br>
 SLE also does not overwrite any existing files for either Hammer or any alternative forks. It is self-contained.
-<br>
-<br>
-<b>I. Setting up SLE from scratch</b>
-<br>The following section assumes the user never set up their Hammer before trying SLE.
+<H4>I. Setting up SLE from scratch</H4>
+The following section assumes the user never set up their Hammer before trying SLE.
 <ol>
 <li>The contents of the downloaded SLE release should be unpacked to the "bin" folder of the target base game, i. e. in the same folder where Valve's Hammer exe is located. For example, if working under <i>Source SDK Base 2013</i> (or a mod for it), SLE should be unpacked to <u>[Steam install directory]\Steamapps\common\Source SDK Base 2013 [Singleplayer or Multiplayer]\bin\</u>.</li>
 <li>Launching SLE (i. e. level_editor.exe) should bring up a user prompt about first-time setup. It will explain that the game configuration needs to be created in the Options, and suggest opening the help page (which is this page, the one you're reading).</li> Either way, the <b>Configure Editor</b> window will open.</li>
@@ -45,9 +43,8 @@ SLE also does not overwrite any existing files for either Hammer or any alternat
 <li>After setting up Game Configs and Compiling, you should be all set. Click OK to save your changes and start the editor.
 <br>After it's loaded, you can open the Tools->Options menu again to either change anything or set up non-game specific editor settings in the other Options tabs. These are covered in detail in the <a href="User's Guide - Options.htm">User's Guide section on new options</a>.</li>
 </ol>
-<br>
-<b>II. Setting up SLE from existing Hammer installation</b></FONT>
-<br>This section assumes Hammer 4.1 already has a config and was used in the past.
+<H4>II. Setting up SLE from existing Hammer installation</H4>
+This section assumes Hammer 4.1 already has a config and was used in the past.
 <br>
 <ol>
 <li>The contents of the downloaded SLE release should be unpacked to Hammer's location, i. e. the \bin\ folder of the target base game.<br>All of SLE's files are named differently from Hammer's, and there shouldn't be any file overwrite prompts. If there are, double-check you're doing everything right.</li>
