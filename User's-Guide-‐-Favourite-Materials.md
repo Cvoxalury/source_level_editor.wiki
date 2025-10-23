@@ -1,7 +1,6 @@
 <H2>Source Level Editor 2.104 Features: Favourite Materials</H2>
-<b>Overview</b></FONT>
-<br>
-<SPAN STYLE="font-size : 10.0pt;"><br>The <b>Favourite Materials</b> browser is a user-controlled preset of frequently used materials.<br>Commonly used materials like skybox, nodraw, hint/skip, player and NPC clips, dev textures, can be put in a list (specific to the chosen game/mod) and appear on the right side of the main Material Browser. From there, they can be fetched quickly when mapping.
+<H4>Overview</H4>
+The <b>Favourite Materials</b> browser is a user-controlled preset of frequently used materials.<br>Commonly used materials like skybox, nodraw, hint/skip, player and NPC clips, dev textures, can be put in a list (specific to the chosen game/mod) and appear on the right side of the main Material Browser. From there, they can be fetched quickly when mapping.
 <br><br>
 <P STYLE="text-align : center;" ALIGN=CENTER>
 <IMG SRC="https://github.com/user-attachments/assets/2d178d40-0f1f-4834-8c2d-b52445a9ea3b" WIDTH="600" VSPACE="0" HSPACE="0" BORDER="0">
