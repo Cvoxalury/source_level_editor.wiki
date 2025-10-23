@@ -6,9 +6,9 @@ Valve Hammer Editor is a trademark of Valve Corporation.
 <br>
 Source Level Editor is made for personal, non-profit use.</P>
 
-<P ALIGN=CENTER><a href="FAQ.htm">FAQ</a></P> 
-<P ALIGN=CENTER><a href="Setup Guide.htm">Setup Guide</a></P> 
-<P ALIGN=CENTER><a href="User's Guide.htm">User's Guide</a></P> 
-<P ALIGN=CENTER><a href="User's Guide - Hotkeys and Keybinds.htm">Hotkey Reference</a></P> 
+<P ALIGN=CENTER><a href="https://github.com/Cvoxalury/source_level_editor/wiki/FAQ">FAQ</a></P> 
+<P ALIGN=CENTER><a href="https://github.com/Cvoxalury/source_level_editor/wiki/Setup Guide">Setup Guide</a></P> 
+<P ALIGN=CENTER><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's Guide">User's Guide</a></P> 
+<P ALIGN=CENTER><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's Guide - Hotkeys and Keybinds">Hotkey Reference</a></P> 
 <P ALIGN=CENTER>If you wish to report an issue or suggest a feature, check the <a href="https://github.com/Cvoxalury/source_level_editor/issues">Issues page</a>.</P>
 <P ALIGN=CENTER>Check the <a href="https://github.com/Cvoxalury/source_level_editor/releases">Releases page</a> for updates.</P>
