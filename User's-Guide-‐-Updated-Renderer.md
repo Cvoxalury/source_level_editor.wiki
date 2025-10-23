@@ -29,7 +29,7 @@ SLE lets you effortlessly hide and unhide brushes covered with Tool Textures - t
 <P STYLE="text-align : center;" ALIGN=CENTER>
 <IMG SRC="https://github.com/user-attachments/assets/1b7ea0cb-e4d0-47bf-9073-0c84e3daac31" VSPACE="0" HSPACE="0" BORDER="0"></P>
 <P STYLE="text-align : left;" ALIGN=LEFT>
-<br>The editor keeps a list of faces using textures from the <u>tools\</u> folder, minus Nodraw, Black and Skybox; rendering these faces can be toggled with the toolbar button <b>Show toolbrush faces</b> or the assigned hotkey (default: <b>T</b>).</SPAN>
+<br>The editor keeps a list of faces using textures from the <u>tools\</u> folder, minus Nodraw, Black and Skybox; rendering these faces can be toggled with the toolbar button <b>Show toolbrush faces</b> or the assigned hotkey (default: <b>T</b>).
 <H4>Hiding Editor Objects</H4>
 The same way tool brushes can be clutter, so can editor objects - entity icons, lines, model helpers. They too can now be hidden with a single button, <b>Show editor-only objects</b> or hotkey (default: <b>Shift+Y</b>).
 <br><br>
