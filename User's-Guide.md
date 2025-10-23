@@ -1,6 +1,6 @@
 `Source Level Editor 2.104`
 <H4>Overview</H4>
-<br>To view the User's Guide, use the sidebar on the right, or click below to go to:
+To view the User's Guide, use the sidebar on the right, or click below to go to:
 <br>
 <ul>
 <li><a href="User's Guide - Hotkeys and Keybinds.htm">Hotkeys and Keybinds guide</a>;</li>
