@@ -1,5 +1,5 @@
-<H2>Source Level Editor 2.104 User's Guide</H2>
-<b>Overview</b>
+`Source Level Editor 2.104`
+<H4>Overview</H4>
 <br>To view the User's Guide, use the sidebar on the right, or click below to go to:
 <br>
 <ul>
