@@ -1,4 +1,4 @@
-<H2>Source Level Editor 2.104 Features: 3-Point Clipping</H2>
+`Source Level Editor 2.104`
 <H4>Tool overview</H4>
 Source Level Editor (SLE) adds a new version of the Clipping Tool - the <b>3-Point Clipping Tool</b>. The regular version uses 2 points and a view axis to build a clipping plane, ensuring it is always perpendicular to the active view; the new version uses 3 points to build a plane at any arbitrary angle, allowing for easy, quick slicing and chiseling of brushes in both 3D and 2D Views.<br>SLE also updates the regular verson in a couple ways; more on that at the bottom.
 <br>
