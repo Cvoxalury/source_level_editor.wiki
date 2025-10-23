@@ -1,15 +1,12 @@
 <H2>Source Level Editor 2.104 Features: 3-Point Clipping</H2>
-<b>Tool overview</b></FONT>
-<br>
-<br>Source Level Editor (SLE) adds a new version of the Clipping Tool - the <b>3-Point Clipping Tool</b>. The regular version uses 2 points and a view axis to build a clipping plane, ensuring it is always perpendicular to the active view; the new version uses 3 points to build a plane at any arbitrary angle, allowing for easy, quick slicing and chiseling of brushes in both 3D and 2D Views.<br>SLE also updates the regular verson in a couple ways; more on that at the bottom.
+<H4>Tool overview</H4>
+Source Level Editor (SLE) adds a new version of the Clipping Tool - the <b>3-Point Clipping Tool</b>. The regular version uses 2 points and a view axis to build a clipping plane, ensuring it is always perpendicular to the active view; the new version uses 3 points to build a plane at any arbitrary angle, allowing for easy, quick slicing and chiseling of brushes in both 3D and 2D Views.<br>SLE also updates the regular verson in a couple ways; more on that at the bottom.
 <br>
 <br>
 <P STYLE="text-align : center;" ALIGN=CENTER>
 <IMG SRC="https://github.com/user-attachments/assets/423da354-03e1-4939-adef-9acced80c49f" VSPACE="0" HSPACE="0" BORDER="0"></P>
-<P STYLE="text-align : left;" ALIGN=LEFT>
-  
-<b>Using the tool</b></FONT>
-<br>
+<P STYLE="text-align : left;" ALIGN=LEFT>  
+<H4>Using the tool</H4>
 The new clipper also works by setting up points in a viewport, adjusting if necessary, and confirming clipping by pressing <b>Enter</b> (or opening the context menu with the right mouse button).<br>The difference is it has 3 plane points, each coloured to help differentiate them, especially when working in both 3D and 2D viewports.<br>At first, one of the points is always "hidden" under another in 2D, because they will be placed at first along the "depth" axis of that viewport. However they can be dragged from "under" another handle, after which it is easy to move all 3 coloured handles in the viewports.
 <br>
 <br><IMG SRC="https://github.com/user-attachments/assets/0f2e90b1-14d7-455c-a961-d93bd5d8856c" WIDTH="250" HEIGHT="250" VSPACE="0" HSPACE="0" BORDER="0">
