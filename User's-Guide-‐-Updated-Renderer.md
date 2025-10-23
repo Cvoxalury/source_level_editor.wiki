@@ -60,6 +60,6 @@ The same way tool brushes can be clutter, so can editor objects - entity icons, 
 </ul> 
 <br>Like tool brushes, these are only hidden in-editor, not affecting compilation.
 <H4>Skybox Preview</H4>
-See <a href="[User's Guide - New Features - Skybox Preview.htm](https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Skybox-Preview)">Skybox Preview</a>.<br>
+See <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Skybox-Preview">Skybox Preview</a>.<br>
 <H4>Material Proxies</H4>
 SLE supports all standard Material Proxies and previews them in realtime, for effects like scrolling textures, Sine, animated textures. There is no setting that controls it; it's always on.<br>One known bug affects Shaded Textured View: in it, proxies often affect the wrong materials (such as a scrolling-texture force field causing nearby metal walls to also scroll), and sometimes causes the UV to stretch. Currently the only solution is to switch away from Shaded Textured View.
