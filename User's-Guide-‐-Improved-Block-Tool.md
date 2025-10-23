@@ -1,4 +1,4 @@
-<H2>Source Level Editor 2.104 Features: Improved Block Tool</FONT></H2>
+`Source Level Editor 2.104`
 <H4>Instant Preview of Primitives</H4>
 <br>Source Level Editor (SLE) allows for instant preview of Block Tool primitives before creating them. It renders the future primitives with a white wireframe in 3D View and wireframe + light grey filling in 2D Views.
 <br>
