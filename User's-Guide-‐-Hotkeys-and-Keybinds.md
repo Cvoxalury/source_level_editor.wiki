@@ -1,7 +1,6 @@
 <H2>Source Level Editor 2.104 Hotkeys and Keybinds</H2>
-<b>Overview</b>
-<br>
-<br>Source Level Editor (SLE) adds numerous new hotkeys and keybinds while also reassigning and removing some from Hammer 4.1.<br>On top of that, <u>nearly all hotkeys and keybinds can now be edited by the user instead of being hard-coded</u>.<br>Below are all hotkeys used by default in SLE. The table does not include removed hotkeys from Hammer 4.1.
+<H4>Overview</H4>
+Source Level Editor (SLE) adds numerous new hotkeys and keybinds while also reassigning and removing some from Hammer 4.1.<br>On top of that, <u>nearly all hotkeys and keybinds can now be edited by the user instead of being hard-coded</u>.<br>Below are all hotkeys used by default in SLE. The table does not include removed hotkeys from Hammer 4.1.
 <br>
 <br>
 <b>List of new or replaced hotkeys/keybinds</b>
@@ -10,10 +9,8 @@
 <br>
 <IMG SRC="https://github.com/user-attachments/assets/76f2bd9f-b29a-4bbb-86bc-c6b51dbff640" WIDTH="576" HEIGHT="1430" VSPACE="0" HSPACE="0" BORDER="0"></P>
 <P STYLE="text-align : left;" ALIGN=LEFT>
-<br>
-<b>Editing hotkeys and keybinds</b>
-<br>
-<br>Hotkeys and keybinds are now loaded from an external file:
+<H4>Editing hotkeys and keybinds</H4>
+Hotkeys and keybinds are now loaded from an external file:
 <ul><li><u>[editor location]\level_editor\cfg\level_editor_keybinds_default.cfg</u></li></ul>
 <br>At the moment, there is no in-editor tab to edit the keybinds. The user needs to do it manually by editing the keybinds file.
 <br>You can edit <u>level_editor_keybinds_defult.cfg</u> directly, but it is advised to keep a separate file:
