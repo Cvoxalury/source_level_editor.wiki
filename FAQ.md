@@ -1,4 +1,5 @@
-# Source Level Editor 2.104 FAQ
+`Source Level Editor 2.104`
+<H4>Frequently Asked Questions</H4>
 <H4>What is Source Level Editor?</H4>
 Source Level Editor (SLE) is a custom edited version of Hammer 4.1. It is not meant to be a radical overhaul of Hammer, rather, it iterates and adds polish to the basic workflow to make mapping experience smoother, more consistent, expanded and, in some areas, automated.<br>Development of SLE started in November 10, 2020.
 <H4>What are SLE's highlights?</H4>
