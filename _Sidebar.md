@@ -15,7 +15,7 @@
 </ul>
 <H4>Using New Features</H4>
 <ul>
-<li><H4><a href="">Hotkeys and Keybinds</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Hotkeys-and-Keybinds">Hotkeys and Keybinds</a></H4></li>
 <li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-3%E2%80%90Point-Clipping-Tool">New 3-Point Clipping Tool</a></H4></li>
 <li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Favourite-Materials">Favourite Materials</a></H4></li>
 <li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Improved-Block-Tool">Improved Block Tool</a></H4></li>
