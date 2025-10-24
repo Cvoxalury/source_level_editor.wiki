@@ -29,7 +29,7 @@ The <b>Fit</b> button  (<FONT COLOR="RED"><b>5</b></FONT>) opens into a drop-dow
 <li><b>Fit Width</b> scales the X value but doesn't affect the Y.</li>
 <li><b>Fit Height</b> is the opposite.</li>
 <li><b>Tile [x times]</b> makes the entire texture fit x amount of times on the face. Values <1 mean fitting half or quarter of the texture on the face.</li>
-<li><b>Reset to Default</b> restores the texture scale to <a href="User's Guide - Options Overview - Game Configs.htm">the default option</a>.</li>
+<li><b>Reset to Default</b> restores the texture scale to <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#game-configs-tab">the default option</a>.</li>
 </ul>
 <H4>Grow/Pick selection by Angle</H4>
 The <b>Grow</b> button (<FONT COLOR="RED"><b>6</b></FONT>, marked as <b>+</b>) can be used for selecting faces adjacent to the current selection, if their normals (angle) lie within tolerance set by the angle control on the right.
