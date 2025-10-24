@@ -118,3 +118,33 @@ This section deals with material loading settings that are specific to the game 
 <li><b>Material folders excluded from the browser:</b> the folders in this list will not appear in the Material browser or the 3D View (will show as missing).<br>The folders marked as <i>(FGD)</i> were added because they are specified in one of the loaded FGDs via the <i>@MaterialExclusion</i> block.</br><code>(SLE)</code> In SLE, the old tree-style folder browser was replaced with a folder name input prompt.</li></br><code>(SLE)</code> In Hammer 4.1, the <i>models\</i> folder is always excluded (this is hardcoded). In SLE, it is excluded via the aforementioned FGD block, and is no longer hardcoded.</li>
 <li><code>(SLE)</code> <b>Material browser cache size:</b> controls the caching of textures in the Texture Browser. Lower values reduce RAM usage but make the browser fetch new textures more often.</li>
 </ol>
+
+<H4>Compiling tab</H4>
+This section deals with compile tools and paths that are specific to the game config.
+<br><br>
+<P STYLE="text-align : center;" ALIGN=CENTER>
+<IMG SRC="https://github.com/user-attachments/assets/865e99ce-b14e-4c69-bdaa-eef2ba4c4c13" VSPACE="0" HSPACE="0" BORDER="0"></P>
+<P STYLE="text-align : left;" ALIGN=LEFT>
+<ol>
+<li><b>Configuration:</b> this drop-down list selects the game config for which the compile tools and paths will be saved.</li>
+<li><b>Game executable:</b> the exe file of the base game. Used to automatically launch the game after compiling.<br>Accepts relative  and absolute paths.</li>
+<li><b>BSP executable:</b> the BSP compiler which creates the core map file.</li>
+<li><b>VIS executable:</b> the VIS compiler which calculates visibility for optimisation and other important uses.</li>
+<li><b>RAD executable:</b> the RAD compiler which calculates the lighting.</li>
+<li><b>Place compiled maps here before running the game:</b> if the map sources (VMF files) are kept separately from compiled BSPs, the maps will be placed in this folder.</li>
+</ol>
+<code>(SLE)</code> In SLE, all file/folder browsers were replaced with full-style browser instead of the old tree-based one.
+
+<H4>Colors tab</H4>
+This section deals with colour settings that are shared between games.
+<br>
+<code>The customisable colours and the Color tab code was made and shared by the now-defunct SDK-2013-Hammer project and adapted for this project.</code>
+<br><br>
+<P STYLE="text-align : center;" ALIGN=CENTER>
+<IMG SRC="https://github.com/user-attachments/assets/a2ddbd7d-531e-4b9e-b545-419b804fde4a" WIDTH="574" HEIGHT="732" VSPACE="0" HSPACE="0" BORDER="0"></P>
+<P STYLE="text-align : left;" ALIGN=LEFT>
+<ol>
+<li><b>Custom colors:</b> if checked, the colours will be read from the controls below. Otherwise stock hardcoded colours will be used.</br>Unchecking this also resets the custom colours to be equal to stock colours.</li>
+<li><b>2D Color scaling checkboxes:</b> if checked, the colour of their respective choices will be scaled by the <a href="User's Guide - Options Overview - 2D Views.htm">2D Views Intensity value</a>.</li>
+<li><b>Colors controls:</b> clicking these will bring up the colour picker to assign the chosen colour.</li>
+</ol>
