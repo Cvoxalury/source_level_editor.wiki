@@ -74,7 +74,7 @@ This section deals with 2D Viewport settings shared between games.
 <li><b>Center on camera after movement in 3D:</b> if checked, when using Camera Tool and having an active camera, 2D Views will center on it after done moving in the 3D view.</li>
 <li><code>(SLE)</code> <b>Snap rotation angle:</b> replaces Hammer's 4.1 checkbox <b>Default to 15 degree rotation</b>. Now the snap angle can be selected from the drop-down list.<br><code>(SLE)</code> In SLE, the snap angle <i>toggle</i> was made into a toolbar button. See <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Toolbars-Overview">the User's Guide section on toolbars</a> for more info.</li>
 </ol>  
-<H5>The <b>Grid</b> box:</H5>.
+<H5>The <b>Grid</b> box:</H5>
 <ol>
 <li><b>Size:</b> the default Grid size when making a new map document.</li>
 <li><b>Intensity:</b> scales the brightness of the Grid lines. Only works in White-on-Black colour mode.</li>
@@ -83,4 +83,25 @@ This section deals with 2D Viewport settings shared between games.
 <li><b>Hide grid lines thinner than 4 pixels:</b> when zooming out, lines that become thinner than 4 pixels won't be seen.</li>
 <li><b>Highlight ever 1024 units:</b> if checked, Grid lines on every 1024 unit will be given their own colour (brown by default).<br>It is recommended to have this on, as 1024 is the standard VBSP chunk size and may affect your optimisation planning.<br>In Hammer 4.1, this setting exists but the checkbox is hidden. It was available in earlier Hammer versions and has been re-enabled in SLE.</li>
 <li><b>Dots instead of lines:</b> self-explanatory.</li>
+</ol>
+
+<H4>3D Views tab</H4>
+This section deals with 3D Viewport settings shared between games.
+<br><br>
+<P STYLE="text-align : center;" ALIGN=CENTER>
+<IMG SRC="https://github.com/user-attachments/assets/15de33c1-3de6-4b9b-911b-7ac92cf69d17" VSPACE="0" HSPACE="0" BORDER="0"></P>
+<P STYLE="text-align : left;" ALIGN=LEFT>
+<ol>
+<li><b>Back clipping plane:</b> controls the maximum drawing distance in 3D.<br>In SLE, the maximum has been raised from 10k to 100k.<br>Keys 1 and 2 (by default) move the distance closer and farther from the camera in the 3D viewport.<br>Lowering this can considerably improve framerate and object selection time in 3D.</li>
+<li><b>Filter textures:</b> only affects GoldSource textures. Kept for legacy reasons.</li>
+<li><b>Animate models:</b> if checked, model entities' animations will play in realtime.<br><code>(SLE)</code> In SLE, this setting is also available in the View menu and the Object Properties' Model tab.</li>
+<li><b>Model render distance:</b> model entities beyond this distance will render as boxes.<br>Lowering this can considerably improve framerate and object selection time in 3D.</li>
+<li><b>Detail render distance:</b> detail objects (grass sprites) beyond this distance won't be drawn.</li>
+<li><b>Use mouselook navigation:</b> if checked, pressing 'z' (by default) in 3D will enter flying camera mode; the mouse turns the camera and the WASDQE keys (by default) move it.<br>If unchecked, a different set of keys control the turnning and movement (see the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Hotkeys-and-Keybinds">User's Guide section on hotkeys and keybinds</a>).<br><code>(SLE)</code> In SLE, holding down the mousewheel (mouse3) also allows turning the camera in 3D, regardless of this checkbox.</li>
+<li><b>Reverse mouse Y axis:</b> self-explanatory.</li>
+<li><b>Forward speed:</b> the normal max speed of the camera.<br><code>(SLE)</code> In SLE, holding down Shift boosts the camera speed.</li>
+<li><b>Time to top speed:</b> the acceleration period of camera speed from 0 to the above value.</li>
+<li><b>Reverse seelction order:</b> relevant for some graphics cards. If checked, the first selected object will be the one farthest from the camera (if objects overlap in the view). Toggle this setting if you experience problems like that.</li>
+<li><b>Camera FOV:</b> self-explanatory.</li>
+<li><code>(SLE)</code> <b>Show missing materials as error texture:</b> if checked, faces and decals that refer to missing <i>VMTs</i> will be rendered with a cyan-graphite checkerboard; otherwise they will be white.<br>Faces and decals that refer to existing <i>VMTs</i> with missing <i>VTFs</i> will still be rendered with the purple-black checkerboard.</li>
 </ol>
