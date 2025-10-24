@@ -43,7 +43,7 @@ The process is very simple and is entirely controlled by the user.
 <ul>
 <li>Select few models don't scale correctly in 3D Skybox. This includes the animated Citadel model in <u>d1_trainstation_06</u>.</li>
 <li>Bounds of the 3D Skybox brushes and its models show without scaling in 2D Views. This is intended, however, some artifacting will be seen when selecting 3D Skybox brushes in 2D.</li>
-<li>3D Skybox is subject to the max drawing distance limit, so it needs to be extended to see all of it. This can be done in the Options (see the <a href="User's Guide - Options Overview - 3D Views.htm">user's guide section on it</a>) or using the 3D Views hotkeys (<b>1</b> and <b>2</b> by default).
+<li>3D Skybox is subject to the max drawing distance limit, so it needs to be extended to see all of it. This can be done in the Options (see the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#3d-views-tab">user's guide section on it</a>) or using the 3D Views hotkeys (<b>1</b> and <b>2</b> by default).
 <li>The previewed objects may also not render when flying too far away from their 'real' position.</li>
 <li>To use the context menu with the previewed (scaled up) objects, you need to right-click their 'real' position'.</li>
 </ul>
