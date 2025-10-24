@@ -145,6 +145,6 @@ This section deals with colour settings that are shared between games.
 <P STYLE="text-align : left;" ALIGN=LEFT>
 <ol>
 <li><b>Custom colors:</b> if checked, the colours will be read from the controls below. Otherwise stock hardcoded colours will be used.</br>Unchecking this also resets the custom colours to be equal to stock colours.</li>
-<li><b>2D Color scaling checkboxes:</b> if checked, the colour of their respective choices will be scaled by the <a href="User's Guide - Options Overview - 2D Views.htm">2D Views Intensity value</a>.</li>
+<li><b>2D Color scaling checkboxes:</b> if checked, the colour of their respective choices will be scaled by the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#the-grid-box">2D Views Intensity value</a>.</li>
 <li><b>Colors controls:</b> clicking these will bring up the colour picker to assign the chosen colour.</li>
 </ol>
