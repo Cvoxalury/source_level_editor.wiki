@@ -7,7 +7,7 @@ Object Properties dialogue (OP) has been updated with several new controls, cosm
 <P STYLE="text-align : left;" ALIGN=LEFT>
 <br>
 <br>The <b>Wiki</b> button (<FONT COLOR="RED"><b>1</b></FONT>) opens a URL on Valve Developer Community (VDC) by passing the class name as part of the address. In other words, if a page about the selected entity exists on VDC, it will open that page.
-<br>The <b>Quick Access</b> button (<FONT COLOR="RED"><b>2</b></FONT>) opens into a drop-down list of suggested classes to quickly change the selection into. These classes are chosen in the Options (see <a href="User's Guide - Options Overview - Game Configs.htm"> the user's guide section</a>).
+<br>The <b>Quick Access</b> button (<FONT COLOR="RED"><b>2</b></FONT>) opens into a drop-down list of suggested classes to quickly change the selection into. These classes are chosen in the Options (see <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#game-configs-tab"> the user's guide section</a>).
 <br>The <b>Random Yaw</b> button (<FONT COLOR="RED"><b>3</b></FONT>, partially obscured) sets the yaw (rotation around the Z axis) to an arbitrary value from 0 to 360. This is useful when putting down clusters of props and not wanting them to look too repepetive.
 <H4>Outputs tab</H4>
 <P STYLE="text-align : center;" ALIGN=CENTER>
