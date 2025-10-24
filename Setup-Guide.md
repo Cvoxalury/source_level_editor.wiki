@@ -42,7 +42,7 @@ The following section assumes the user never set up their Hammer before trying S
 <li>The <FONT COLOR="NAVY"><b>Place compiled maps here before running the game</b></FONT> refers to the directory where compiled BSP files should be copied to. Most likely this will be your game/mod's <b>maps\</b> directory.</li>
 </ol>
 <li>After setting up Game Configs and Compiling, you should be all set. Click OK to save your changes and start the editor.
-<br>After it's loaded, you can open the Tools->Options menu again to either change anything or set up non-game specific editor settings in the other Options tabs. These are covered in detail in the <a href="User's Guide - Options.htm">User's Guide section on new options</a>.</li>
+<br>After it's loaded, you can open the Tools->Options menu again to either change anything or set up non-game specific editor settings in the other Options tabs. These are covered in detail in the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options">User's Guide section on new options</a>.</li>
 </ol>
 <H4>II. Setting up SLE from existing Hammer installation</H4>
 This section assumes Hammer 4.1 already has a config and was used in the past.
@@ -59,5 +59,5 @@ This section assumes Hammer 4.1 already has a config and was used in the past.
 <br>Essentially, having a pre-existing Hammer install is the easiest way to set up SLE.
 </li>
 </ol>
-<li>Do note that only <i>Game Configurations</i> can be imported automatically from Hammer 4.1. Non-game specific editor settings - such as Viewport settings - are stored in the Windows registry.<br>SLE uses its own registry folder to store settings - you'll need to set them up again to your liking.<br>You can find information on updated editor options in the <a href="User's Guide - Options Overview - Game Configs.htm">User's Guide section on new options</a>.</li>
+<li>Do note that only <i>Game Configurations</i> can be imported automatically from Hammer 4.1. Non-game specific editor settings - such as Viewport settings - are stored in the Windows registry.<br>SLE uses its own registry folder to store settings - you'll need to set them up again to your liking.<br>You can find information on updated editor options in the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options">User's Guide section on new options</a>.</li>
 </ol>  
