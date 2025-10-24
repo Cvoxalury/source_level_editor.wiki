@@ -14,6 +14,6 @@ The <b>Favourite Materials</b> browser is a user-controlled preset of frequently
 <IMG SRC="https://github.com/user-attachments/assets/9d89d9e4-da7e-4962-b456-e18b377b74ab" VSPACE="0" HSPACE="0" BORDER="0"></P>
 <P STYLE="text-align : left;" ALIGN=LEFT>
 <br>To save the changes, either open Options and press OK, or close the editor.</li>
-<li>Alternatively, open the <b>Options->Materials</b> tab. There you can manage the list directly; see the <a href="User's Guide - Options Overview - Materials.htm">user's guide section on that tab.</a></li>
+<li>Alternatively, open the <b>Options->Materials</b> tab. There you can manage the list directly; see the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#materials-tab">user's guide section on that tab.</a></li>
 </ol>
 If you do not wish to use the Favourite Materials and do not want the mini-browser to appear, simply keep the Favourites list empty.
