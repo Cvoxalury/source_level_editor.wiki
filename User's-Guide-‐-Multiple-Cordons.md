@@ -21,7 +21,7 @@ The two main changes in regards to using the Cordon is a new VisGroups bar tab, 
 <IMG SRC="https://github.com/user-attachments/assets/bac054d6-cbf9-4b03-9ead-0563c0ed7739" VSPACE="0" HSPACE="0" BORDER="0">
 <br><i>The toolbar with the three cordon buttons: Toggle cordon state, Edit cordon bounds, New cordon.</i></P>
 <P STYLE="text-align : left;" ALIGN=LEFT>
-<br>As described in the <a href="User's Guide - Toolbars Overview.htm">guide's section on the toolbars</a>, <b>Toggle cordon state</b> and <b>Edit cordon bounds</b> need at least one cordon to work; <b>New cordon</b> adds a cordon (and prompts the user to name it).
+<br>As described in the <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Toolbars-Overview">guide's section on the toolbars</a>, <b>Toggle cordon state</b> and <b>Edit cordon bounds</b> need at least one cordon to work; <b>New cordon</b> adds a cordon (and prompts the user to name it).
 <br>When the new cordon gets added, it enables the bounds editing mode. After adjusting the cordon, exit the mode by switching to the Selection Tool.
 <br>To edit an existing cordon again, select it with left-click (on either the cordon or the 'box' sub-element) in the tab, then press the toolbar button.
 <br>
