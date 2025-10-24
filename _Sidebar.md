@@ -4,7 +4,14 @@
 <H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide">User's Guide</a></H4>
 <H4>Editor Overview</H4>
 <ul>
-<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options-%E2%80%90-Game-Configs">Options - Game Configs</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#game-configs-tab">Options - Game Configs</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#general-tab">Options - General</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#2d-views-tab">Options - 2D Views</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#3d-views-tab">Options - 3D Views</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#materials-tab">Options - Materials</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#compiling-tab">Options - Compiling</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#colors-tab">Options - Colors</a></H4></li>
+<li><H4><a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Toolbars-Overview">Toolbars Overview</a></H4></li>
 </ul>
 <H4>Using New Features</H4>
 <ul>
