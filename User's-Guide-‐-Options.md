@@ -105,3 +105,16 @@ This section deals with 3D Viewport settings shared between games.
 <li><b>Camera FOV:</b> self-explanatory.</li>
 <li><code>(SLE)</code> <b>Show missing materials as error texture:</b> if checked, faces and decals that refer to missing <i>VMTs</i> will be rendered with a cyan-graphite checkerboard; otherwise they will be white.<br>Faces and decals that refer to existing <i>VMTs</i> with missing <i>VTFs</i> will still be rendered with the purple-black checkerboard.</li>
 </ol>
+
+<H4>Materials tab</H4>
+This section deals with material loading settings that are specific to the game config.
+<br><br>
+<P STYLE="text-align : center;" ALIGN=CENTER>
+<IMG SRC="https://github.com/user-attachments/assets/5c9eecdf-b9c5-4cf3-a39b-e2b6d268e19c" WIDTH="574" HEIGHT="732" VSPACE="0" HSPACE="0" BORDER="0"></P>
+<P STYLE="text-align : left;" ALIGN=LEFT>
+<ol>
+<li><code>(SLE)</code> <b>Configuration:</b> this drop-down list selects the game config for which the material settings will be saved.</li>
+<li><code>(SLE)</code> <b>Material browser favourites list:</b> materials in this list will show in the <b>Favourites mini-browser</b> on the right side of the main <b>Material browser</b>. They are meant to provide quick access to commonly used materials.<br>The <b>Add</b> button opens the Material browser for texture selection.<br>The <b>Remove</b> button removes the highlighted material from the list. See more info in <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Favourite-Materials">the User's Guide section on the Favourites</a>.</li>
+<li><b>Material folders excluded from the browser:</b> the folders in this list will not appear in the Material browser or the 3D View (will show as missing).<br>The folders marked as <i>(FGD)</i> were added because they are specified in one of the loaded FGDs via the <i>@MaterialExclusion</i> block.</br><code>(SLE)</code> In SLE, the old tree-style folder browser was replaced with a folder name input prompt.</li></br><code>(SLE)</code> In Hammer 4.1, the <i>models\</i> folder is always excluded (this is hardcoded). In SLE, it is excluded via the aforementioned FGD block, and is no longer hardcoded.</li>
+<li><code>(SLE)</code> <b>Material browser cache size:</b> controls the caching of textures in the Texture Browser. Lower values reduce RAM usage but make the browser fetch new textures more often.</li>
+</ol>
