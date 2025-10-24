@@ -12,7 +12,7 @@ Source Level Editor (SLE) allows for instant preview of Block Tool primitives be
 <IMG SRC="https://github.com/user-attachments/assets/24e38cea-e310-4308-8b06-bbdcfb89eaec" WIDTH="600" VSPACE="0" HSPACE="0" BORDER="0">
 <br><i>Instant previews of a Torus.</i></P>
 <P STYLE="text-align : left;" ALIGN=LEFT>
-<br>Note: as of SLE 2.104, it does not preview reorienting or stretching primitives on creation (if <a href="User's Guide - Options Overview - 2D Views.htm">either</a> of <a href="User's Guide - Options Overview - General.htm">the settings</a> are chosen).</SPAN>
+<br>Note: as of SLE 2.104, it does not preview reorienting or stretching primitives on creation (if <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#2d-views-tab">either</a> of <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#general-tab">the settings</a> are chosen).</SPAN>
 <H4>Extended Primitives Category</H4>
 In addition to Primitives and Prefabs categories of created objects, Block Tool can now create <b>Extended Primitives</b> - a category of more complex polyhedrons that would otherwise require using more than one brush or time-consuming clipping or vertex editing.
 <br>
@@ -41,5 +41,5 @@ All of them are can be previewed before creation like the regular primitives.
 <H4>Miscellaneous changes</H4>
 <ul>
 <li>Block Tool now has the <b>Start Angle</b> control.<br>It allows for rotating the primitive before the creation; previously it was only possible for Arches and Toruses.<br>As of 2.104 it does not rotate Wedges or Blocks.</li>
-<li>Block Tool can now be 'nudged' (if nudging by arrow keys is <a href="User's Guide - Options Overview - 2D Views.htm">enabled in the settings</a>.</li>
+<li>Block Tool can now be 'nudged' (if nudging by arrow keys is <a href="https://github.com/Cvoxalury/source_level_editor/wiki/User's-Guide-%E2%80%90-Options#2d-views-tab">enabled in the settings</a>.</li>
 <li>Block Tool can now be initiated (as in placing the creation box) in the 3D View, for faster building when using maximised 3D Viewport.</li>
